@@ -12,6 +12,7 @@ Tasks to be done by April 10,2021
 <li> Implement Menu Basic Design and Features</li>
 <li> Discuss Standout Feature and discuss it with sir</li>
 <li> Discuss Menu design</li>
-<li>Start working on User Interface document</li>
+<li>Start working on and Preferably Finish  User Interface document</li>
+<li> Research how to implement special feature</li>
 </ol>
 
