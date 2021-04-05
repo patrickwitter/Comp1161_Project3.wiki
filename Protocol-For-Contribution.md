@@ -1,5 +1,7 @@
 <h1>Guidelines for Contribution</h1>
 <br/>
+<h7><em>Author:Patrick Witter</em></h7>
+<br/>
 <ul>
 <li> <b>Always</b> pull from the remote to your main branch before you start contributing</li>
 <li> 
@@ -14,7 +16,7 @@ Instead create an appropriately named branch i.e. "Feature#-Author".
 <li> Assign a reviewer</li>
 </ul>
 
-<h1>Guidelines for Reviewing<h1>
+<h1>Guidelines for Reviewing</h1>
 <br/>
 <ul>
 <li> Pull the <b>BRANCH</b> that you are reviewing.
